@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ember_bg">#161B26</color>
+    <color name="ember_accent">#FF7A2E</color>
+    <color name="ember_gold">#FFD09A</color>
+    <color name="ember_crimson">#B8322E</color>
+</resources>
